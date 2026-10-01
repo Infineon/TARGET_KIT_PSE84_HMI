@@ -16,7 +16,15 @@
 <title>Features</title>
 <para>This HMI kit carries a PSOC™ E84 MCU (PSE846GPS2DBZC4A). The kit also has 128-Mb Octal flash, 128-Mb Octal RAM and on-board LBEE5HY2FY module with Wi-Fi/Bluetooth® connectivity. <linebreak/>
  The board features an on-board programmer/debugger (KitProg3), R-Pi compatible, MIPI-DSI, analog and digital microphones, USB device Type-C connector, 6-axis IMU sensor, 3-axis magnetometer, barometric pressure sensor, humidity sensor, radar, user LEDs, and a user button. The MCU power domain and peripheral power domain supports following operating voltages - 1.8 V, 3.3 V. <linebreak/>
- <bold>Note:</bold> For this BSP, the WCO and CLK_BAK settings from the device configurator are overwritten in the BSP initialization code to use the external RTC as the WCO source and the WCO as the CLK_BAK source.</para>
+</para>
+<para><bold>Note:</bold> <linebreak/>
+</para>
+<para><orderedlist>
+<listitem><para>For this BSP, the WCO and CLK_BAK settings from the device configurator are overwritten in the BSP initialization code to use the external RTC as the WCO source and the WCO as the CLK_BAK source. <linebreak/>
+</para>
+</listitem><listitem><para>To match the kit configuration where external load capacitors (C156, C157) are present on the hardware, the BSP configures the ECO mode to ‘Ceramic Resonator’. This disables the MCU’s internal load capacitors by setting the internal trim capacitance (‘Ctrim’) to 0, preventing over-loading of the ECO crystal. Refer to the Kit User Guide for more information.</para>
+</listitem></orderedlist>
+</para>
 </sect1>
 <sect1 id="index_1autotoc_md3">
 <title>BSP Configuration</title>

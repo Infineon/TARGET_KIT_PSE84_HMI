@@ -8,98 +8,6 @@
   </compound>
   <compound refid="bsp__settings_8md" kind="file"><name>bsp_settings.md</name>
   </compound>
-  <compound refid="partition__ARMCM33_8h" kind="file"><name>partition_ARMCM33.h</name>
-    <member refid="partition__ARMCM33_8h_1a5d3c4650c83cff572c76fa8b2e93e0e2" kind="define"><name>SCB_CSR_DEEPSLEEPS_VAL</name></member>
-    <member refid="partition__ARMCM33_8h_1ab96a48ef1e61ff6c4381f176f516d42a" kind="define"><name>SCB_AIRCR_SYSRESETREQS_VAL</name></member>
-    <member refid="partition__ARMCM33_8h_1af793d3bb2c17452fb37cdad00e42b19c" kind="define"><name>SCB_AIRCR_PRIS_VAL</name></member>
-    <member refid="partition__ARMCM33_8h_1acc1adfad5ada1deaaf4fbde32c208b52" kind="define"><name>SCB_AIRCR_BFHFNMINS_VAL</name></member>
-    <member refid="partition__ARMCM33_8h_1ac5e4ae0e45dfaa5ab860137b323e4e6c" kind="define"><name>TZ_FPU_NS_USAGE</name></member>
-    <member refid="partition__ARMCM33_8h_1a8ae2db9fdba0964c7bc93fedf6656daf" kind="define"><name>SCB_NSACR_CP10_11_VAL</name></member>
-    <member refid="partition__ARMCM33_8h_1a3257c3618e4e89f7855709f3eeb8bc29" kind="define"><name>FPU_FPCCR_TS_VAL</name></member>
-    <member refid="partition__ARMCM33_8h_1a3406c219c74220aecc35a3df9b2836fa" kind="define"><name>FPU_FPCCR_CLRONRETS_VAL</name></member>
-    <member refid="partition__ARMCM33_8h_1ac114f2555f0b40b5023c2ffcaba59e47" kind="define"><name>FPU_FPCCR_CLRONRET_VAL</name></member>
-    <member refid="partition__ARMCM33_8h_1ac5b905c54f9bd22fdc79298609931a2a" kind="define"><name>NVIC_INIT_ITNS0</name></member>
-    <member refid="partition__ARMCM33_8h_1afc9c9b597db35bf25c9f56d7144632c4" kind="define"><name>NVIC_INIT_ITNS0_VAL</name></member>
-    <member refid="partition__ARMCM33_8h_1a3c083c9897b52931f3c09b72739ecef5" kind="define"><name>NVIC_INIT_ITNS1</name></member>
-    <member refid="partition__ARMCM33_8h_1acb4c9ed786467bcb9956c4925487864b" kind="define"><name>NVIC_INIT_ITNS1_VAL</name></member>
-    <member refid="partition__ARMCM33_8h_1af5f1f72cb8058a39651d57601f24e616" kind="define"><name>NVIC_INIT_ITNS2</name></member>
-    <member refid="partition__ARMCM33_8h_1ac165ac621d6ccd458aede7ec704432ea" kind="define"><name>NVIC_INIT_ITNS2_VAL</name></member>
-    <member refid="partition__ARMCM33_8h_1a5b6d8aa1ad8ff2993574370b31da810a" kind="define"><name>NVIC_INIT_ITNS3</name></member>
-    <member refid="partition__ARMCM33_8h_1a071369f1266e46aef49398b3788cd616" kind="define"><name>NVIC_INIT_ITNS3_VAL</name></member>
-    <member refid="partition__ARMCM33_8h_1a38982b38fd5f58f658d437e30ab9231e" kind="define"><name>NVIC_INIT_ITNS4</name></member>
-    <member refid="partition__ARMCM33_8h_1a23306d1c4e5ec6ab73713d4e2c3bb7f6" kind="define"><name>NVIC_INIT_ITNS4_VAL</name></member>
-    <member refid="partition__ARMCM33_8h_1a5860357bf02f500f5609c102c7a48d84" kind="define"><name>NVIC_INIT_ITNS5</name></member>
-    <member refid="partition__ARMCM33_8h_1accb219f86382e20f76c723aa2ac49aab" kind="define"><name>NVIC_INIT_ITNS5_VAL</name></member>
-    <member refid="partition__ARMCM33_8h_1a6aef1f62f8a2494b24f686f8efa11a88" kind="define"><name>NVIC_INIT_ITNS6</name></member>
-    <member refid="partition__ARMCM33_8h_1a8f2aef3207954e05c8580f3e1e5ae093" kind="define"><name>NVIC_INIT_ITNS6_VAL</name></member>
-    <member refid="partition__ARMCM33_8h_1a4df6a95eb384d16eda1f2e9a08f52f1b" kind="define"><name>NVIC_INIT_ITNS7</name></member>
-    <member refid="partition__ARMCM33_8h_1a11b8bd6fe6f0af8927951635ca3b30b3" kind="define"><name>NVIC_INIT_ITNS7_VAL</name></member>
-    <member refid="partition__ARMCM33_8h_1aeb2e133b56cafe3be1ec899252fd8df7" kind="define"><name>NVIC_INIT_ITNS8</name></member>
-    <member refid="partition__ARMCM33_8h_1a4592bf2140dc2bab2c7224e085f93f4a" kind="define"><name>NVIC_INIT_ITNS8_VAL</name></member>
-    <member refid="partition__ARMCM33_8h_1ae5abf1606d7002259030269e0b51f872" kind="define"><name>NVIC_INIT_ITNS9</name></member>
-    <member refid="partition__ARMCM33_8h_1aab62eb91078758e3e3e17dc5ca0d31dd" kind="define"><name>NVIC_INIT_ITNS9_VAL</name></member>
-    <member refid="partition__ARMCM33_8h_1a3a274d89b09a8f7d5b294c2ac7cab30b" kind="define"><name>NVIC_INIT_ITNS10</name></member>
-    <member refid="partition__ARMCM33_8h_1a203b591a62fd0425f8452134823d35c1" kind="define"><name>NVIC_INIT_ITNS10_VAL</name></member>
-    <member refid="partition__ARMCM33_8h_1a43411c4464462a4015d8ccf76e70c91d" kind="define"><name>NVIC_INIT_ITNS11</name></member>
-    <member refid="partition__ARMCM33_8h_1ac9cad75826fb56c099354aa3ce920cec" kind="define"><name>NVIC_INIT_ITNS11_VAL</name></member>
-    <member refid="partition__ARMCM33_8h_1ac9bdc0a825970ec04388c13934b6ac39" kind="define"><name>NVIC_INIT_ITNS12</name></member>
-    <member refid="partition__ARMCM33_8h_1a379ed833e27b01db813dd0947f9608e5" kind="define"><name>NVIC_INIT_ITNS12_VAL</name></member>
-    <member refid="partition__ARMCM33_8h_1a1699783bb33c15a9a0abac8adbe2fa34" kind="define"><name>NVIC_INIT_ITNS13</name></member>
-    <member refid="partition__ARMCM33_8h_1aff556e1810805ea8c83370815565a8da" kind="define"><name>NVIC_INIT_ITNS13_VAL</name></member>
-    <member refid="partition__ARMCM33_8h_1a5b5926c53989fa3df8f751e48d8d6b96" kind="define"><name>NVIC_INIT_ITNS14</name></member>
-    <member refid="partition__ARMCM33_8h_1a61fea1ce3fb6a0fb4fd665576e5a01da" kind="define"><name>NVIC_INIT_ITNS14_VAL</name></member>
-    <member refid="partition__ARMCM33_8h_1a1c74e073fc2c3fa7cc8bf41a4fcf237e" kind="define"><name>NVIC_INIT_ITNS15</name></member>
-    <member refid="partition__ARMCM33_8h_1a002fcc0fdac3c6d763e9878b566031d4" kind="define"><name>NVIC_INIT_ITNS15_VAL</name></member>
-    <member refid="partition__ARMCM33_8h_1ac450419cd111ab16d61f8a6d6623500d" kind="define"><name>SCB_NS_CPACR_CP10_CP11_ENABLE</name></member>
-    <member refid="partition__ARMCM33_8h_1a1518b7c6f3d219189c0ef653b816642a" kind="function"><name>SysCtrlBlk_Setup</name></member>
-    <member refid="partition__ARMCM33_8h_1a3fa2ceb7d4abd343689b7435d2bbcb5e" kind="function"><name>NVIC_NS_Setup</name></member>
-  </compound>
-  <compound refid="s__start__pse84_8c" kind="file"><name>s_start_pse84.c</name>
-    <member refid="s__start__pse84_8c_1acbbef3cd4c73f0404236f4e8e5fc5e09" kind="define"><name>DEAD_LOOP</name></member>
-    <member refid="s__start__pse84_8c_1a9dc448e11c2eaf6c76121781cfe6cd05" kind="variable"><name>__VECTOR_TABLE_ATTRIBUTE</name></member>
-    <member refid="s__start__pse84_8c_1ae170394739948b9e912f6d4946183036" kind="function"><name>CY_MISRA_FP_BLOCK_START</name></member>
-    <member refid="s__start__pse84_8c_1ad2fd62b5edcc41fe0fd5acf169ee6275" kind="function"><name>__asm</name></member>
-    <member refid="s__start__pse84_8c_1af594b16498a8a99ceceb8d4cee3de1c5" kind="function"><name>SysLib_FaultHandler</name></member>
-    <member refid="s__start__pse84_8c_1a69610f77f69ec14dda80d8090841122d" kind="function"><name>S_Reset_Handler</name></member>
-    <member refid="s__start__pse84_8c_1a486604c9de20430c6cc185db1317f9d9" kind="function"><name>S_NMIException_Handler</name></member>
-    <member refid="s__start__pse84_8c_1a320ee7f85fe6778b55ff89874e1e48b9" kind="function"><name>S_HardFault_Handler</name></member>
-    <member refid="s__start__pse84_8c_1a35187c6a06833ca5daf7d29c46e8278b" kind="function"><name>S_MemManage_Handler</name></member>
-    <member refid="s__start__pse84_8c_1ad79df2d600dae138d752a2115391fd0f" kind="function"><name>S_BusFault_Handler</name></member>
-    <member refid="s__start__pse84_8c_1a9599782770a0fed052aaba5ee626f822" kind="function"><name>S_UsageFault_Handler</name></member>
-    <member refid="s__start__pse84_8c_1abd560fc3f62fecd7aab164c8719f9c22" kind="function"><name>S_SecureFault_Handler</name></member>
-    <member refid="s__start__pse84_8c_1acdd4be9a608e13c221ed191e31891eb4" kind="function"><name>S_SVC_Handler</name></member>
-    <member refid="s__start__pse84_8c_1a0b02998510d8468f7c081f4cb8a9619c" kind="function"><name>S_DebugMon_Handler</name></member>
-    <member refid="s__start__pse84_8c_1a03dff78e883d9e15ba25316155dc3cad" kind="function"><name>S_PendSV_Handler</name></member>
-    <member refid="s__start__pse84_8c_1a905ef08794da21e89753762830356fef" kind="function"><name>S_SysTick_Handler</name></member>
-    <member refid="s__start__pse84_8c_1a15d36144194f869428ce1b8076c89acf" kind="function"><name>S_InterruptHandler</name></member>
-  </compound>
-  <compound refid="s__system__init_8c" kind="file"><name>s_system_init.c</name>
-    <member refid="s__system__init_8c_1aa5ab93e9fffa1ac0bbf2e62ca7c11514" kind="function"><name>SystemInitStage2</name></member>
-  </compound>
-  <compound refid="s__system__pse84_8c" kind="file"><name>s_system_pse84.c</name>
-    <member refid="s__system__pse84_8c_1a5cadba035f5ebdb00dcd70d01ef3e9b3" kind="define"><name>CY_CLK_HFCLK0_FREQ_HZ_DEFAULT</name></member>
-    <member refid="s__system__pse84_8c_1a2f30d7ab7a0bbf3b862387fb39ed3394" kind="define"><name>CY_CLK_PERICLK_FREQ_HZ_DEFAULT</name></member>
-    <member refid="s__system__pse84_8c_1ab4cc32901c7c918f8afd1d1d3885b8cd" kind="define"><name>CY_CLK_SYSTEM_FREQ_HZ_DEFAULT</name></member>
-    <member refid="s__system__pse84_8c_1a2bddc1076d557927c273c1255bb0435d" kind="define"><name>CY_DELAY_MS_OVERFLOW_THRESHOLD</name></member>
-    <member refid="s__system__pse84_8c_1a7ce6941bfc591de584305c405edd173f" kind="define"><name>CY_DELAY_1K_THRESHOLD</name></member>
-    <member refid="s__system__pse84_8c_1ad1ae9b4f0eab0f1ae5e94ff2ef6163ae" kind="define"><name>CY_DELAY_1K_MINUS_1_THRESHOLD</name></member>
-    <member refid="s__system__pse84_8c_1a0658126e98c6e971f8ab4b611edc437b" kind="define"><name>CY_DELAY_1M_THRESHOLD</name></member>
-    <member refid="s__system__pse84_8c_1a7fa46fa65576764fe6e7fe70216214f3" kind="define"><name>CY_DELAY_1M_MINUS_1_THRESHOLD</name></member>
-    <member refid="s__system__pse84_8c_1a39b8191a0fc5e177b11f4eb04f368a68" kind="define"><name>CY_ROOT_PATH_SRC_IMO</name></member>
-    <member refid="s__system__pse84_8c_1a206f6d0a5bcca6ff6b4174f11eb416d3" kind="define"><name>CY_ROOT_PATH_SRC_EXT</name></member>
-    <member refid="s__system__pse84_8c_1abe9f787f4941445ce74b923e772abd44" kind="define"><name>CY_ROOT_PATH_SRC_DSI_MUX</name></member>
-    <member refid="s__system__pse84_8c_1a9915befcb33c7383ef4e1cbd329ac0be" kind="define"><name>CY_ROOT_PATH_SRC_DSI_MUX_HVILO</name></member>
-    <member refid="s__system__pse84_8c_1af7b2f4303dc8fbcc320897b994c944b1" kind="define"><name>CY_ROOT_PATH_SRC_DSI_MUX_WCO</name></member>
-    <member refid="s__system__pse84_8c_1a72f502aada35e1282f50a995ab55ebec" kind="define"><name>SCB_CPACR_CP10_CP11_ENABLE</name></member>
-    <member refid="group__group__system__config__globals__edge_1gaa3cd3e43291e81e795d642b79b6088e6" kind="variable"><name>SystemCoreClock</name></member>
-    <member refid="group__group__system__config__globals__edge_1gacacb048cf07405e3bb7d2aeca6ed1339" kind="variable"><name>cy_AhbFreqHz</name></member>
-    <member refid="s__system__pse84_8c_1a4d9e1b2b20e89093355c2d5da8638d37" kind="variable"><name>cy_delayFreqHz</name></member>
-    <member refid="s__system__pse84_8c_1adc13cad6509d7cc483888dbaba8d7117" kind="variable"><name>cy_delayFreqKhz</name></member>
-    <member refid="s__system__pse84_8c_1a8cbe34bc8bdc0874633ef9a5c398a29d" kind="variable"><name>cy_delayFreqMhz</name></member>
-    <member refid="group__group__system__config__functions__edge_1ga93f514700ccf00d08dbdcff7f1224eb2" kind="function"><name>SystemInit</name></member>
-    <member refid="group__group__system__config__functions__edge_1ga70ad2d6aad9d042677abbbbc571f9d68" kind="function"><name>Cy_SystemInit</name></member>
-    <member refid="group__group__system__config__functions__edge_1gae0c36a9591fe6e9c45ecb21a794f0f0f" kind="function"><name>SystemCoreClockUpdate</name></member>
-  </compound>
   <compound refid="COMPONENT__CM33_2COMPONENT__NON__SECURE__DEVICE_2ns__start__pse84_8c" kind="file"><name>COMPONENT_CM33/COMPONENT_NON_SECURE_DEVICE/ns_start_pse84.c</name>
     <member refid="COMPONENT__CM33_2COMPONENT__NON__SECURE__DEVICE_2ns__start__pse84_8c_1a8cf89f1db9507674f7cec65aeefbd4fb" kind="variable"><name>__VECTOR_TABLE_ATTRIBUTE</name></member>
     <member refid="COMPONENT__CM33_2COMPONENT__NON__SECURE__DEVICE_2ns__start__pse84_8c_1ae170394739948b9e912f6d4946183036" kind="function"><name>CY_MISRA_FP_BLOCK_START</name></member>
@@ -193,6 +101,98 @@
     <member refid="group__group__system__config__functions__edge_1ga70ad2d6aad9d042677abbbbc571f9d68" kind="function"><name>Cy_SystemInit</name></member>
     <member refid="group__group__system__config__functions__edge_1gae0c36a9591fe6e9c45ecb21a794f0f0f" kind="function"><name>SystemCoreClockUpdate</name></member>
     <member refid="group__group__system__config__functions__edge_1ga15d44a0428b12582b056c2501fbe52e2" kind="function"><name>SystemCoreClockSetup</name></member>
+  </compound>
+  <compound refid="partition__ARMCM33_8h" kind="file"><name>partition_ARMCM33.h</name>
+    <member refid="partition__ARMCM33_8h_1a5d3c4650c83cff572c76fa8b2e93e0e2" kind="define"><name>SCB_CSR_DEEPSLEEPS_VAL</name></member>
+    <member refid="partition__ARMCM33_8h_1ab96a48ef1e61ff6c4381f176f516d42a" kind="define"><name>SCB_AIRCR_SYSRESETREQS_VAL</name></member>
+    <member refid="partition__ARMCM33_8h_1af793d3bb2c17452fb37cdad00e42b19c" kind="define"><name>SCB_AIRCR_PRIS_VAL</name></member>
+    <member refid="partition__ARMCM33_8h_1acc1adfad5ada1deaaf4fbde32c208b52" kind="define"><name>SCB_AIRCR_BFHFNMINS_VAL</name></member>
+    <member refid="partition__ARMCM33_8h_1ac5e4ae0e45dfaa5ab860137b323e4e6c" kind="define"><name>TZ_FPU_NS_USAGE</name></member>
+    <member refid="partition__ARMCM33_8h_1a8ae2db9fdba0964c7bc93fedf6656daf" kind="define"><name>SCB_NSACR_CP10_11_VAL</name></member>
+    <member refid="partition__ARMCM33_8h_1a3257c3618e4e89f7855709f3eeb8bc29" kind="define"><name>FPU_FPCCR_TS_VAL</name></member>
+    <member refid="partition__ARMCM33_8h_1a3406c219c74220aecc35a3df9b2836fa" kind="define"><name>FPU_FPCCR_CLRONRETS_VAL</name></member>
+    <member refid="partition__ARMCM33_8h_1ac114f2555f0b40b5023c2ffcaba59e47" kind="define"><name>FPU_FPCCR_CLRONRET_VAL</name></member>
+    <member refid="partition__ARMCM33_8h_1ac5b905c54f9bd22fdc79298609931a2a" kind="define"><name>NVIC_INIT_ITNS0</name></member>
+    <member refid="partition__ARMCM33_8h_1afc9c9b597db35bf25c9f56d7144632c4" kind="define"><name>NVIC_INIT_ITNS0_VAL</name></member>
+    <member refid="partition__ARMCM33_8h_1a3c083c9897b52931f3c09b72739ecef5" kind="define"><name>NVIC_INIT_ITNS1</name></member>
+    <member refid="partition__ARMCM33_8h_1acb4c9ed786467bcb9956c4925487864b" kind="define"><name>NVIC_INIT_ITNS1_VAL</name></member>
+    <member refid="partition__ARMCM33_8h_1af5f1f72cb8058a39651d57601f24e616" kind="define"><name>NVIC_INIT_ITNS2</name></member>
+    <member refid="partition__ARMCM33_8h_1ac165ac621d6ccd458aede7ec704432ea" kind="define"><name>NVIC_INIT_ITNS2_VAL</name></member>
+    <member refid="partition__ARMCM33_8h_1a5b6d8aa1ad8ff2993574370b31da810a" kind="define"><name>NVIC_INIT_ITNS3</name></member>
+    <member refid="partition__ARMCM33_8h_1a071369f1266e46aef49398b3788cd616" kind="define"><name>NVIC_INIT_ITNS3_VAL</name></member>
+    <member refid="partition__ARMCM33_8h_1a38982b38fd5f58f658d437e30ab9231e" kind="define"><name>NVIC_INIT_ITNS4</name></member>
+    <member refid="partition__ARMCM33_8h_1a23306d1c4e5ec6ab73713d4e2c3bb7f6" kind="define"><name>NVIC_INIT_ITNS4_VAL</name></member>
+    <member refid="partition__ARMCM33_8h_1a5860357bf02f500f5609c102c7a48d84" kind="define"><name>NVIC_INIT_ITNS5</name></member>
+    <member refid="partition__ARMCM33_8h_1accb219f86382e20f76c723aa2ac49aab" kind="define"><name>NVIC_INIT_ITNS5_VAL</name></member>
+    <member refid="partition__ARMCM33_8h_1a6aef1f62f8a2494b24f686f8efa11a88" kind="define"><name>NVIC_INIT_ITNS6</name></member>
+    <member refid="partition__ARMCM33_8h_1a8f2aef3207954e05c8580f3e1e5ae093" kind="define"><name>NVIC_INIT_ITNS6_VAL</name></member>
+    <member refid="partition__ARMCM33_8h_1a4df6a95eb384d16eda1f2e9a08f52f1b" kind="define"><name>NVIC_INIT_ITNS7</name></member>
+    <member refid="partition__ARMCM33_8h_1a11b8bd6fe6f0af8927951635ca3b30b3" kind="define"><name>NVIC_INIT_ITNS7_VAL</name></member>
+    <member refid="partition__ARMCM33_8h_1aeb2e133b56cafe3be1ec899252fd8df7" kind="define"><name>NVIC_INIT_ITNS8</name></member>
+    <member refid="partition__ARMCM33_8h_1a4592bf2140dc2bab2c7224e085f93f4a" kind="define"><name>NVIC_INIT_ITNS8_VAL</name></member>
+    <member refid="partition__ARMCM33_8h_1ae5abf1606d7002259030269e0b51f872" kind="define"><name>NVIC_INIT_ITNS9</name></member>
+    <member refid="partition__ARMCM33_8h_1aab62eb91078758e3e3e17dc5ca0d31dd" kind="define"><name>NVIC_INIT_ITNS9_VAL</name></member>
+    <member refid="partition__ARMCM33_8h_1a3a274d89b09a8f7d5b294c2ac7cab30b" kind="define"><name>NVIC_INIT_ITNS10</name></member>
+    <member refid="partition__ARMCM33_8h_1a203b591a62fd0425f8452134823d35c1" kind="define"><name>NVIC_INIT_ITNS10_VAL</name></member>
+    <member refid="partition__ARMCM33_8h_1a43411c4464462a4015d8ccf76e70c91d" kind="define"><name>NVIC_INIT_ITNS11</name></member>
+    <member refid="partition__ARMCM33_8h_1ac9cad75826fb56c099354aa3ce920cec" kind="define"><name>NVIC_INIT_ITNS11_VAL</name></member>
+    <member refid="partition__ARMCM33_8h_1ac9bdc0a825970ec04388c13934b6ac39" kind="define"><name>NVIC_INIT_ITNS12</name></member>
+    <member refid="partition__ARMCM33_8h_1a379ed833e27b01db813dd0947f9608e5" kind="define"><name>NVIC_INIT_ITNS12_VAL</name></member>
+    <member refid="partition__ARMCM33_8h_1a1699783bb33c15a9a0abac8adbe2fa34" kind="define"><name>NVIC_INIT_ITNS13</name></member>
+    <member refid="partition__ARMCM33_8h_1aff556e1810805ea8c83370815565a8da" kind="define"><name>NVIC_INIT_ITNS13_VAL</name></member>
+    <member refid="partition__ARMCM33_8h_1a5b5926c53989fa3df8f751e48d8d6b96" kind="define"><name>NVIC_INIT_ITNS14</name></member>
+    <member refid="partition__ARMCM33_8h_1a61fea1ce3fb6a0fb4fd665576e5a01da" kind="define"><name>NVIC_INIT_ITNS14_VAL</name></member>
+    <member refid="partition__ARMCM33_8h_1a1c74e073fc2c3fa7cc8bf41a4fcf237e" kind="define"><name>NVIC_INIT_ITNS15</name></member>
+    <member refid="partition__ARMCM33_8h_1a002fcc0fdac3c6d763e9878b566031d4" kind="define"><name>NVIC_INIT_ITNS15_VAL</name></member>
+    <member refid="partition__ARMCM33_8h_1ac450419cd111ab16d61f8a6d6623500d" kind="define"><name>SCB_NS_CPACR_CP10_CP11_ENABLE</name></member>
+    <member refid="partition__ARMCM33_8h_1a1518b7c6f3d219189c0ef653b816642a" kind="function"><name>SysCtrlBlk_Setup</name></member>
+    <member refid="partition__ARMCM33_8h_1a3fa2ceb7d4abd343689b7435d2bbcb5e" kind="function"><name>NVIC_NS_Setup</name></member>
+  </compound>
+  <compound refid="s__start__pse84_8c" kind="file"><name>s_start_pse84.c</name>
+    <member refid="s__start__pse84_8c_1acbbef3cd4c73f0404236f4e8e5fc5e09" kind="define"><name>DEAD_LOOP</name></member>
+    <member refid="s__start__pse84_8c_1a9dc448e11c2eaf6c76121781cfe6cd05" kind="variable"><name>__VECTOR_TABLE_ATTRIBUTE</name></member>
+    <member refid="s__start__pse84_8c_1ae170394739948b9e912f6d4946183036" kind="function"><name>CY_MISRA_FP_BLOCK_START</name></member>
+    <member refid="s__start__pse84_8c_1ad2fd62b5edcc41fe0fd5acf169ee6275" kind="function"><name>__asm</name></member>
+    <member refid="s__start__pse84_8c_1af594b16498a8a99ceceb8d4cee3de1c5" kind="function"><name>SysLib_FaultHandler</name></member>
+    <member refid="s__start__pse84_8c_1a69610f77f69ec14dda80d8090841122d" kind="function"><name>S_Reset_Handler</name></member>
+    <member refid="s__start__pse84_8c_1a486604c9de20430c6cc185db1317f9d9" kind="function"><name>S_NMIException_Handler</name></member>
+    <member refid="s__start__pse84_8c_1a320ee7f85fe6778b55ff89874e1e48b9" kind="function"><name>S_HardFault_Handler</name></member>
+    <member refid="s__start__pse84_8c_1a35187c6a06833ca5daf7d29c46e8278b" kind="function"><name>S_MemManage_Handler</name></member>
+    <member refid="s__start__pse84_8c_1ad79df2d600dae138d752a2115391fd0f" kind="function"><name>S_BusFault_Handler</name></member>
+    <member refid="s__start__pse84_8c_1a9599782770a0fed052aaba5ee626f822" kind="function"><name>S_UsageFault_Handler</name></member>
+    <member refid="s__start__pse84_8c_1abd560fc3f62fecd7aab164c8719f9c22" kind="function"><name>S_SecureFault_Handler</name></member>
+    <member refid="s__start__pse84_8c_1acdd4be9a608e13c221ed191e31891eb4" kind="function"><name>S_SVC_Handler</name></member>
+    <member refid="s__start__pse84_8c_1a0b02998510d8468f7c081f4cb8a9619c" kind="function"><name>S_DebugMon_Handler</name></member>
+    <member refid="s__start__pse84_8c_1a03dff78e883d9e15ba25316155dc3cad" kind="function"><name>S_PendSV_Handler</name></member>
+    <member refid="s__start__pse84_8c_1a905ef08794da21e89753762830356fef" kind="function"><name>S_SysTick_Handler</name></member>
+    <member refid="s__start__pse84_8c_1a15d36144194f869428ce1b8076c89acf" kind="function"><name>S_InterruptHandler</name></member>
+  </compound>
+  <compound refid="s__system__init_8c" kind="file"><name>s_system_init.c</name>
+    <member refid="s__system__init_8c_1aa5ab93e9fffa1ac0bbf2e62ca7c11514" kind="function"><name>SystemInitStage2</name></member>
+  </compound>
+  <compound refid="s__system__pse84_8c" kind="file"><name>s_system_pse84.c</name>
+    <member refid="s__system__pse84_8c_1a5cadba035f5ebdb00dcd70d01ef3e9b3" kind="define"><name>CY_CLK_HFCLK0_FREQ_HZ_DEFAULT</name></member>
+    <member refid="s__system__pse84_8c_1a2f30d7ab7a0bbf3b862387fb39ed3394" kind="define"><name>CY_CLK_PERICLK_FREQ_HZ_DEFAULT</name></member>
+    <member refid="s__system__pse84_8c_1ab4cc32901c7c918f8afd1d1d3885b8cd" kind="define"><name>CY_CLK_SYSTEM_FREQ_HZ_DEFAULT</name></member>
+    <member refid="s__system__pse84_8c_1a2bddc1076d557927c273c1255bb0435d" kind="define"><name>CY_DELAY_MS_OVERFLOW_THRESHOLD</name></member>
+    <member refid="s__system__pse84_8c_1a7ce6941bfc591de584305c405edd173f" kind="define"><name>CY_DELAY_1K_THRESHOLD</name></member>
+    <member refid="s__system__pse84_8c_1ad1ae9b4f0eab0f1ae5e94ff2ef6163ae" kind="define"><name>CY_DELAY_1K_MINUS_1_THRESHOLD</name></member>
+    <member refid="s__system__pse84_8c_1a0658126e98c6e971f8ab4b611edc437b" kind="define"><name>CY_DELAY_1M_THRESHOLD</name></member>
+    <member refid="s__system__pse84_8c_1a7fa46fa65576764fe6e7fe70216214f3" kind="define"><name>CY_DELAY_1M_MINUS_1_THRESHOLD</name></member>
+    <member refid="s__system__pse84_8c_1a39b8191a0fc5e177b11f4eb04f368a68" kind="define"><name>CY_ROOT_PATH_SRC_IMO</name></member>
+    <member refid="s__system__pse84_8c_1a206f6d0a5bcca6ff6b4174f11eb416d3" kind="define"><name>CY_ROOT_PATH_SRC_EXT</name></member>
+    <member refid="s__system__pse84_8c_1abe9f787f4941445ce74b923e772abd44" kind="define"><name>CY_ROOT_PATH_SRC_DSI_MUX</name></member>
+    <member refid="s__system__pse84_8c_1a9915befcb33c7383ef4e1cbd329ac0be" kind="define"><name>CY_ROOT_PATH_SRC_DSI_MUX_HVILO</name></member>
+    <member refid="s__system__pse84_8c_1af7b2f4303dc8fbcc320897b994c944b1" kind="define"><name>CY_ROOT_PATH_SRC_DSI_MUX_WCO</name></member>
+    <member refid="s__system__pse84_8c_1a72f502aada35e1282f50a995ab55ebec" kind="define"><name>SCB_CPACR_CP10_CP11_ENABLE</name></member>
+    <member refid="group__group__system__config__globals__edge_1gaa3cd3e43291e81e795d642b79b6088e6" kind="variable"><name>SystemCoreClock</name></member>
+    <member refid="group__group__system__config__globals__edge_1gacacb048cf07405e3bb7d2aeca6ed1339" kind="variable"><name>cy_AhbFreqHz</name></member>
+    <member refid="s__system__pse84_8c_1a4d9e1b2b20e89093355c2d5da8638d37" kind="variable"><name>cy_delayFreqHz</name></member>
+    <member refid="s__system__pse84_8c_1adc13cad6509d7cc483888dbaba8d7117" kind="variable"><name>cy_delayFreqKhz</name></member>
+    <member refid="s__system__pse84_8c_1a8cbe34bc8bdc0874633ef9a5c398a29d" kind="variable"><name>cy_delayFreqMhz</name></member>
+    <member refid="group__group__system__config__functions__edge_1ga93f514700ccf00d08dbdcff7f1224eb2" kind="function"><name>SystemInit</name></member>
+    <member refid="group__group__system__config__functions__edge_1ga70ad2d6aad9d042677abbbbc571f9d68" kind="function"><name>Cy_SystemInit</name></member>
+    <member refid="group__group__system__config__functions__edge_1gae0c36a9591fe6e9c45ecb21a794f0f0f" kind="function"><name>SystemCoreClockUpdate</name></member>
   </compound>
   <compound refid="cybsp_8c" kind="file"><name>cybsp.c</name>
     <member refid="cybsp_8c_1afa59dac61cf3d20529cee4978cf0de40" kind="define"><name>CYBSP_SYSCLK_PM_CALLBACK_ORDER</name></member>

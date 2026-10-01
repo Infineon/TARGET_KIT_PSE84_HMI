@@ -10,9 +10,14 @@ The PSOC™ Edge E84 HMI Kit (KIT_PSE84_HMI) is based on the PSOC™ Edge family
 To use code from the BSP, simply include a reference to `cybsp.h`.
 
 ## Features
-This HMI kit carries a PSOC™ E84 MCU (PSE846GPS2DBZC4A). The kit also has 128-Mb Octal flash, 128-Mb Octal RAM and on-board LBEE5HY2FY module with Wi-Fi/Bluetooth® connectivity.  
-The board features an on-board programmer/debugger (KitProg3), R-Pi compatible, MIPI-DSI, analog and digital microphones, USB device Type-C connector, 6-axis IMU sensor, 3-axis magnetometer, barometric pressure sensor, humidity sensor, radar, user LEDs, and a user button. The MCU power domain and peripheral power domain supports following operating voltages - 1.8 V, 3.3 V.  
- **Note:** For this BSP, the WCO and CLK_BAK settings from the device configurator are overwritten in the BSP initialization code to use the external RTC as the WCO source and the WCO as the CLK_BAK source.
+This HMI kit carries a PSOC™ E84 MCU (PSE846GPS2DBZC4A). The kit also has 128-Mb Octal flash, 128-Mb Octal RAM and on-board LBEE5HY2FY module with Wi-Fi/Bluetooth® connectivity.
+The board features an on-board programmer/debugger (KitProg3), R-Pi compatible, MIPI-DSI, analog and digital microphones, USB device Type-C connector, 6-axis IMU sensor, 3-axis magnetometer, barometric pressure sensor, humidity sensor, radar, user LEDs, and a user button. The MCU power domain and peripheral power domain supports following operating voltages - 1.8 V, 3.3 V.
+
+ **Note:**
+
+1. For this BSP, the WCO and CLK_BAK settings from the device configurator are overwritten in the BSP initialization code to use the external RTC as the WCO source and the WCO as the CLK_BAK source.
+
+2. To match the kit configuration where external load capacitors (C156, C157) are present on the hardware, the BSP configures the ECO mode to ‘Ceramic Resonator’. This disables the MCU’s internal load capacitors by setting the internal trim capacitance (‘Ctrim’) to 0, preventing over-loading of the ECO crystal. Refer to the Kit User Guide for more information.
 
 
 ## BSP Configuration

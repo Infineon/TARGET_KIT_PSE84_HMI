@@ -16,6 +16,13 @@ The KIT_PSE84_HMI library includes the following:
 * API documentation
 
 ### What Changed?
+#### v1.4.1
+* ECO configurations update for KIT_PSE84_HMI
+#### v1.4.0
+* Updated to latest personalities in design.modus
+* Updated PSE84_SMIF.FLM flash loader to v5.0.3
+* Updated bsp.mk linker script selection logic for CM33 non-secure build
+* Updated CM33 and CM55 linker scripts with READONLY section attributes
 #### v1.3.0
 * Updated BSP for Modustoolbox 3.7
 #### v1.2.0
