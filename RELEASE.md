@@ -16,7 +16,8 @@ The KIT_PSE84_HMI library includes the following:
 * API documentation
 
 ### What Changed?
-#### v1.4.1
+#### v1.5.0
+* Added LLVM 22.1.0 compiler support
 * ECO configurations update for KIT_PSE84_HMI
 #### v1.4.0
 * Updated to latest personalities in design.modus
@@ -37,11 +38,11 @@ This version of the KIT_PSE84_HMI BSP was validated for compatibility with the f
 
 | Software and Tools                        | Version |
 | :---                                      | :----:  |
-| ModusToolbox™ Software Environment        | 3.6.0   |
+| ModusToolbox™ Software Environment        | 3.7.0   |
 | GCC Compiler                              | 14.2.1  |
-| ARM Compiler&reg;                         | 6.16    |
 | IAR Compiler                              | 9.50.1  |
-| LLVM ARM Compiler                         | 19.1.1  |
+| ARM Compiler&reg;                         | 6.22    |
+| Arm Toolchain for Embedded (ATfE)         | 22.1.0  |
 
 Minimum required ModusToolbox™ Software Environment: v3.6.0
 
@@ -55,4 +56,4 @@ Minimum required ModusToolbox™ Software Environment: v3.6.0
 [api]: https://infineon.github.io/TARGET_KIT_PSE84_HMI/html/modules.html
 
 ---
-© Cypress Semiconductor Corporation (an Infineon company) or an affiliate of Cypress Semiconductor Corporation, 2019-2023.
+© Infineon Technologies AG or an affiliate of Infineon Technologies AG, 2019-2026.

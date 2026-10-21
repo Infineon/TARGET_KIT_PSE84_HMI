@@ -10,6 +10,12 @@
 <sect1 id="index_1autotoc_md1">
 <title>Overview</title>
 <para>The PSOC™ Edge E84 HMI Kit (KIT_PSE84_HMI) is based on the PSOC™ Edge family of devices. It enables the evaluation and development of applications for the PSOC™ Edge E84 MCU.</para>
+<para><image type="html" name="board.png"></image>
+ <image type="latex" name="board.png"></image>
+ <image type="rtf" name="board.png"></image>
+ <image type="docbook" name="board.png"></image>
+ <image type="xml" name="board.png"></image>
+</para>
 <para>To use code from the BSP, simply include a reference to <computeroutput>cybsp.h</computeroutput>.</para>
 </sect1>
 <sect1 id="index_1autotoc_md2">
@@ -231,7 +237,7 @@
 </listitem></itemizedlist>
 </para>
 <para><hruler/>
- © Cypress Semiconductor Corporation (an Infineon company) or an affiliate of Cypress Semiconductor Corporation, 2019-2025. </para>
+ © Infineon Technologies AG or an affiliate of Infineon Technologies AG, 2019-2026. </para>
 </sect1>
     </detaileddescription>
     <location file="output/bsps/TARGET_KIT_PSE84_HMI/README.md"/>

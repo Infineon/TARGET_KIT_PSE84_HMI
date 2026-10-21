@@ -1,6 +1,6 @@
 {
     "core": {
-        "version": "1.4.1.1094"
+        "version": "1.5.0.1211"
     },
     "opt": {
         "props": {
@@ -59,7 +59,7 @@
             "min_tools": "3.7.0",
             "template": {
                 "id": "mtb-template-pse8xxgp",
-                "version": "release-v1.4.0"
+                "version": "release-v1.5.0"
             }
         }
     }

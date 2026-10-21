@@ -5,13 +5,13 @@
 The PSOC™ Edge E84 HMI Kit (KIT_PSE84_HMI) is based on the PSOC™ Edge family of devices. It enables the evaluation and development of applications for the PSOC™ Edge E84 MCU.
 
 
-
+![](docs/html/board.png)
 
 To use code from the BSP, simply include a reference to `cybsp.h`.
 
 ## Features
-This HMI kit carries a PSOC™ E84 MCU (PSE846GPS2DBZC4A). The kit also has 128-Mb Octal flash, 128-Mb Octal RAM and on-board LBEE5HY2FY module with Wi-Fi/Bluetooth® connectivity.
-The board features an on-board programmer/debugger (KitProg3), R-Pi compatible, MIPI-DSI, analog and digital microphones, USB device Type-C connector, 6-axis IMU sensor, 3-axis magnetometer, barometric pressure sensor, humidity sensor, radar, user LEDs, and a user button. The MCU power domain and peripheral power domain supports following operating voltages - 1.8 V, 3.3 V.
+This HMI kit carries a PSOC™ E84 MCU (PSE846GPS2DBZC4A). The kit also has 128-Mb Octal flash, 128-Mb Octal RAM and on-board LBEE5HY2FY module with Wi-Fi/Bluetooth® connectivity.  
+The board features an on-board programmer/debugger (KitProg3), R-Pi compatible, MIPI-DSI, analog and digital microphones, USB device Type-C connector, 6-axis IMU sensor, 3-axis magnetometer, barometric pressure sensor, humidity sensor, radar, user LEDs, and a user button. The MCU power domain and peripheral power domain supports following operating voltages - 1.8 V, 3.3 V.  
 
  **Note:**
 
@@ -137,4 +137,4 @@ See the [BSP API Reference Manual][api] for the complete list of the provided in
 [settings]: https://infineon.github.io/TARGET_KIT_PSE84_HMI/html/md_bsp_settings.html
 
 ---
-© Cypress Semiconductor Corporation (an Infineon company) or an affiliate of Cypress Semiconductor Corporation, 2019-2025.
+© Infineon Technologies AG or an affiliate of Infineon Technologies AG, 2019-2026.

@@ -14,7 +14,7 @@
 <codeline><highlight class="normal">The<sp/>PSOC™<sp/>Edge<sp/>E84<sp/>HMI<sp/>Kit<sp/>(KIT_PSE84_HMI)<sp/>is<sp/>based<sp/>on<sp/>the<sp/>PSOC™<sp/>Edge<sp/>family<sp/>of<sp/>devices.<sp/>It<sp/>enables<sp/>the<sp/>evaluation<sp/>and<sp/>development<sp/>of<sp/>applications<sp/>for<sp/>the<sp/>PSOC™<sp/>Edge<sp/>E84<sp/>MCU.</highlight></codeline>
 <codeline></codeline>
 <codeline></codeline>
-<codeline></codeline>
+<codeline><highlight class="normal">![](board.png)</highlight></codeline>
 <codeline></codeline>
 <codeline><highlight class="normal">To<sp/>use<sp/>code<sp/>from<sp/>the<sp/>BSP,<sp/>simply<sp/>include<sp/>a<sp/>reference<sp/>to<sp/>`cybsp.h`.</highlight></codeline>
 <codeline></codeline>
@@ -146,7 +146,7 @@
 <codeline><highlight class="normal">[settings]:<sp/>md_bsp_settings.html</highlight></codeline>
 <codeline></codeline>
 <codeline><highlight class="normal">---</highlight></codeline>
-<codeline><highlight class="normal">©<sp/>Cypress<sp/>Semiconductor<sp/>Corporation<sp/>(an<sp/>Infineon<sp/>company)<sp/>or<sp/>an<sp/>affiliate<sp/>of<sp/>Cypress<sp/>Semiconductor<sp/>Corporation,<sp/>2019-2025.</highlight></codeline>
+<codeline><highlight class="normal">©<sp/>Infineon<sp/>Technologies<sp/>AG<sp/>or<sp/>an<sp/>affiliate<sp/>of<sp/>Infineon<sp/>Technologies<sp/>AG,<sp/>2019-2026.</highlight></codeline>
     </programlisting>
     <location file="output/bsps/TARGET_KIT_PSE84_HMI/README.md"/>
   </compounddef>
