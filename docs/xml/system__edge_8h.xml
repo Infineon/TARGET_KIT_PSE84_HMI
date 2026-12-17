@@ -228,7 +228,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="output/bsps/TARGET_KIT_PSE84_HMI/system_edge.h" line="114" column="17" bodyfile="output/bsps/TARGET_KIT_PSE84_HMI/COMPONENT_CM33/COMPONENT_NON_SECURE_DEVICE/ns_system_pse84.c" bodystart="53" bodyend="-1" declfile="output/bsps/TARGET_KIT_PSE84_HMI/system_edge.h" declline="114" declcolumn="17"/>
+        <location file="output/bsps/TARGET_KIT_PSE84_HMI/system_edge.h" line="114" column="17" bodyfile="output/bsps/TARGET_KIT_PSE84_HMI/COMPONENT_CM33/COMPONENT_NON_SECURE_DEVICE/ns_system_pse84.c" bodystart="57" bodyend="-1" declfile="output/bsps/TARGET_KIT_PSE84_HMI/system_edge.h" declline="114" declcolumn="17"/>
       </memberdef>
       </sectiondef>
       <sectiondef kind="func">
@@ -248,7 +248,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="output/bsps/TARGET_KIT_PSE84_HMI/system_edge.h" line="120" column="13" bodyfile="output/bsps/TARGET_KIT_PSE84_HMI/COMPONENT_CM33/COMPONENT_NON_SECURE_DEVICE/ns_system_pse84.c" bodystart="98" bodyend="102" declfile="output/bsps/TARGET_KIT_PSE84_HMI/system_edge.h" declline="120" declcolumn="13"/>
+        <location file="output/bsps/TARGET_KIT_PSE84_HMI/system_edge.h" line="120" column="13" bodyfile="output/bsps/TARGET_KIT_PSE84_HMI/COMPONENT_CM33/COMPONENT_NON_SECURE_DEVICE/ns_system_pse84.c" bodystart="102" bodyend="106" declfile="output/bsps/TARGET_KIT_PSE84_HMI/system_edge.h" declline="120" declcolumn="13"/>
       </memberdef>
       <memberdef kind="function" id="system__edge_8h_1ae0c36a9591fe6e9c45ecb21a794f0f0f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -266,7 +266,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="output/bsps/TARGET_KIT_PSE84_HMI/system_edge.h" line="127" column="13" bodyfile="output/bsps/TARGET_KIT_PSE84_HMI/COMPONENT_CM33/COMPONENT_NON_SECURE_DEVICE/ns_system_pse84.c" bodystart="117" bodyend="135" declfile="output/bsps/TARGET_KIT_PSE84_HMI/system_edge.h" declline="127" declcolumn="13"/>
+        <location file="output/bsps/TARGET_KIT_PSE84_HMI/system_edge.h" line="127" column="13" bodyfile="output/bsps/TARGET_KIT_PSE84_HMI/COMPONENT_CM33/COMPONENT_NON_SECURE_DEVICE/ns_system_pse84.c" bodystart="121" bodyend="139" declfile="output/bsps/TARGET_KIT_PSE84_HMI/system_edge.h" declline="127" declcolumn="13"/>
       </memberdef>
       <memberdef kind="function" id="system__edge_8h_1a15d44a0428b12582b056c2501fbe52e2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -289,7 +289,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="output/bsps/TARGET_KIT_PSE84_HMI/system_edge.h" line="133" column="13" bodyfile="output/bsps/TARGET_KIT_PSE84_HMI/COMPONENT_CM33/COMPONENT_NON_SECURE_DEVICE/ns_system_pse84.c" bodystart="140" bodyend="150" declfile="output/bsps/TARGET_KIT_PSE84_HMI/system_edge.h" declline="133" declcolumn="13"/>
+        <location file="output/bsps/TARGET_KIT_PSE84_HMI/system_edge.h" line="133" column="13" bodyfile="output/bsps/TARGET_KIT_PSE84_HMI/COMPONENT_CM33/COMPONENT_NON_SECURE_DEVICE/ns_system_pse84.c" bodystart="144" bodyend="154" declfile="output/bsps/TARGET_KIT_PSE84_HMI/system_edge.h" declline="133" declcolumn="13"/>
       </memberdef>
       <memberdef kind="function" id="group__group__system__config__cm55__functions__edge_1gae852a7b7f1309b8d97c11eb2ee713179" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>uint32_t</type>

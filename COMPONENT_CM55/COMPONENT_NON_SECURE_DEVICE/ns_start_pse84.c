@@ -24,7 +24,7 @@
  */
 
 /*
- * CMSIS Device Startup file modified to adapt for PSOC Edge Device. 
+ * CMSIS Device Startup file modified to adapt for PSOC Edge Device.
  */
 
 #include <stdio.h>
@@ -35,6 +35,10 @@
 #include "cy_syspm.h"
 #include "cy_syslib.h"
 #include "cmsis_compiler.h"
+
+#if defined(__cplusplus)
+extern "C" {
+#endif
 
 #define SCB_NS_CPACR_CP10_CP11_ENABLE      (0xFUL << 20u)
 
@@ -535,3 +539,7 @@ CY_MISRA_BLOCK_END('MISRA C-2012 Rule 18.3')
 CY_MISRA_BLOCK_END('MISRA C-2012 Rule 18.1')
 CY_MISRA_BLOCK_END('ARRAY_VS_SINGLETON')
 CY_MISRA_BLOCK_END('MISRA C-2012 Rule 8.6')
+
+#if defined(__cplusplus)
+}
+#endif

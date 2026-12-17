@@ -16,6 +16,8 @@ The KIT_PSE84_HMI library includes the following:
 * API documentation
 
 ### What Changed?
+#### v1.6.0
+* Synced PSE84 BSPs with mtb-template-pse8xxgp v1.6.0
 #### v1.5.0
 * Added LLVM 22.1.0 compiler support
 * ECO configurations update for KIT_PSE84_HMI
